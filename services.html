@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خدماتنا — شركة المتحدة للمصاعد</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-md lg:px-xl h-20 flex items-center justify-between gap-md">
+      <a href="index.html" class="flex items-center gap-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary rounded">
+        <div class="w-11 h-11 rounded bg-primary flex items-center justify-center shrink-0">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="2" stroke="#C8A45D" stroke-width="1.8"></rect>
+            <path d="M12 7L9 10H15L12 7Z" fill="#FFFFFF"></path>
+            <path d="M12 17L15 14H9L12 17Z" fill="#C8A45D"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-primary leading-tight" data-design-text-token="title-md">شركة المتحدة للمصاعد</span>
+          <span class="font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Almotahida Elevators</span>
+        </div>
+      </a>
+
+      <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-lg">
+        <a href="index.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">الرئيسية</a>
+        <a href="about.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">من نحن</a>
+        <a href="services.html" aria-current="page" class="font-label text-label-md text-secondary border-b-2 border-secondary pb-xs whitespace-nowrap" data-design-text-token="label-md">خدماتنا</a>
+        <a href="elevators.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">أنواع المصاعد</a>
+        <a href="projects.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">مشاريعنا</a>
+        <a href="why-us.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">لماذا المتحدة؟</a>
+        <a href="faq.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">الأسئلة الشائعة</a>
+        <a href="contact.html" class="font-label text-label-md text-on-surface hover:text-secondary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-md">اتصل بنا</a>
+      </nav>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <a href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-sm bg-whatsapp text-on-whatsapp hover:opacity-90 transition-opacity duration-state-change font-label text-label-md px-md py-sm rounded shadow-sm whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-md">تواصل واتساب</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface-container-low text-primary hover:bg-surface-container transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="lg:hidden bg-surface border-t border-outline-variant px-md py-md">
+      <nav aria-label="قائمة الجوال" class="flex flex-col gap-sm">
+        <a href="index.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">الرئيسية</a>
+        <a href="about.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">من نحن</a>
+        <a href="services.html" aria-current="page" class="font-label text-label-lg text-secondary bg-primary-container px-md py-sm rounded">خدماتنا</a>
+        <a href="elevators.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">أنواع المصاعد</a>
+        <a href="projects.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">مشاريعنا</a>
+        <a href="why-us.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">لماذا المتحدة؟</a>
+        <a href="faq.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">الأسئلة الشائعة</a>
+        <a href="contact.html" class="font-label text-label-lg text-on-surface hover:bg-surface-container-low px-md py-sm rounded">اتصل بنا</a>
+        <a href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer" class="mt-sm inline-flex items-center justify-center gap-sm bg-whatsapp text-on-whatsapp font-label text-label-lg px-md py-md rounded">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span>تواصل عبر واتساب</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="bg-primary text-on-primary py-2xl lg:py-3xl border-b-4 border-accent">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-md">
+        <span class="font-label text-label-md text-accent" data-design-text-token="label-md">خدماتنا الهندسية</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-on-primary" data-design-text-token="display-md">حلول متكاملة للمصاعد في الرياض</h1>
+        <p class="font-body text-body-lg text-on-primary/85 max-w-2xl" data-design-text-token="body-lg">
+          نغطي كافة احتياجاتكم من التوريد والتركيب، إلى الصيانة الوقائية، الإصلاحات الطارئة، والتحديث الفني.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="bg-surface-container-low py-3xl">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
+        <!-- 1. Installation -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-card-hover flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2Cig0Jw8Ftt_y-Se8x9OiMCrO1ZpQ4c7RJKA8AT7TTW3B812IlqODmSomC3z-ckqMKm85w8Vk11-XtVWimmZGgB2duepmJFoW9v_foJZXFCarefPe5yvHSoFxjf6RoU2fP_FQiKHlFLHjTr3NEF4nDqVN3TVUGmX8Hj3wWgU8o0pU3EyTwzFpLlhFUrTqmAmevPWAy1l_VWGg0rXh1WR8o0pjLOJTv9oi4yqXDpzFf4VOVmyUPKNUziiR4VjVcQ" alt="تركيب المصاعد الجديدة" class="w-full h-56 object-cover">
+            <div class="p-lg flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface-strong" data-design-text-token="headline-sm">تركيب المصاعد</h2>
+              <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                تنفيذ أعمال التركيب الكاملة للمباني الجديدة أو القائمة باستخدام أحدث أدوات المعايرة والضبط لضمان انسيابية الحركة.
+              </p>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg pt-sm border-t border-outline-variant">
+            <a href="contact.html" class="inline-flex items-center gap-xs font-label text-label-md text-secondary hover:text-primary">
+              <span>اعرف المزيد واطلب معاينة</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- 2. Periodic Maintenance -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-card-hover flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtAq_qowxJUmk1lrykALYIMH2AxmEWVIvJ2oHVDcgau-mm3v7lPKSOZHRhgeEaqTT9pPlnNNPbLV7hmBkxLful5eWdS1kY5tGenhun2HpWNou-dwcfVwaATId3AE4CKSL6mM3tBOiDpquLH-8LlnMESqXEWa_CWUEfOaYvf0u6sv5EMqDkwubrgTQSE4yGWps7_W8UJD5iERVJHUMpeMTkJ1kpSNZJUX8cwA5CLq_Qx1Sh8MTavST0hgmUEsYv" alt="الصيانة الدورية للمصاعد" class="w-full h-56 object-cover">
+            <div class="p-lg flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface-strong" data-design-text-token="headline-sm">الصيانة الدورية</h2>
+              <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                عقود صيانة وقائية منتظمة تشمل الفحص الميكانيكي والكهربائي والتشحيم وضبط الأبواب للحفاظ على كفاءة المصعد.
+              </p>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg pt-sm border-t border-outline-variant">
+            <a href="contact.html" class="inline-flex items-center gap-xs font-label text-label-md text-secondary hover:text-primary">
+              <span>اعرف المزيد واطلب عقد صيانة</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- 3. Emergency Repairs -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-card-hover flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsk3PH8ZzTacGijUZT2sKEg0UXVhaXRkh_ckyzhjLoKAITfUBQG-NCDlYzeBrwTLAmlCBwT1O-5wjhti-e63Gcql6J41SKzLft36QnA4Fkhf8x7X3X900mRFxcOADDjoUM2lvEIwVJDPfpcELJYOyxTnho0xe-HV_ck_O47qGxNgt_0ErSI2yENmLuMg1I3XtVKp0c-9jt_3avPxt_Sax-fNUpxs-W3ro-L1g9yMvbdQwvFIyYt-oxnJrV" alt="إصلاح الأعطال الطارئة للمصاعد" class="w-full h-56 object-cover">
+            <div class="p-lg flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface-strong" data-design-text-token="headline-sm">إصلاح الأعطال الطارئة</h2>
+              <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                تشخيص سريع ودقيق للأعطال المفاجئة مع استبدال المكونات التالفة وإعادة المصعد للعمل بأمان تام.
+              </p>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg pt-sm border-t border-outline-variant">
+            <a href="contact.html" class="inline-flex items-center gap-xs font-label text-label-md text-secondary hover:text-primary">
+              <span>اعرف المزيد واطلب فني</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- 4. Modernization -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-card-hover flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy-MLzYkDYJm1HNQ5lI-aiksGCKeiMROulcwmY8_7b9MaCDf5EgKCb0sojx17lKbblhOvNkPykSZ20nRhsLyDsvMPuR4wUTnkrgJ4eieiFTy_29FuTujXu0TgCUr7P_tz5lLlq3rQiVqYdaIwHlguAPmO91Ax145KO1toH6Cp84SLRNoSbaGejr9bAvSrOdSXEQs1EA5TE9BptpR9XuUeed3Yavn6RrKGbBjg7vQtkMTnYlM37ViS3DSzIG90" alt="تحديث وتطوير المصاعد القديمة" class="w-full h-56 object-cover">
+            <div class="p-lg flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface-strong" data-design-text-token="headline-sm">تحديث وتطوير المصاعد</h2>
+              <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                تجديد الكبائن، لوحات التحكم الرقمية، وأنظمة القيادة لرفع مستوى الأمان وتوفير الطاقة وتحسين المظهر الداخلي.
+              </p>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg pt-sm border-t border-outline-variant">
+            <a href="contact.html" class="inline-flex items-center gap-xs font-label text-label-md text-secondary hover:text-primary">
+              <span>اعرف المزيد عن التحديث</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- 5. Spare Parts -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-card-hover flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0d63Emtq8GnL0vcTRWmAFUsFSRKebf63ZpSI-hHnZw5CfRgwPTNmJWflB6LIemm_jyMevz3WSGxsyKZo0HnybUJ-osSgnM1Nv5EV2Y_GwF5xSSEjSNEOj6ER5MAHrHuKNtTDzUrrv9MzobwzJixezxJem3WF5Y9RBbJ_4_x1Q3WIAnbXBKUV_cxDkfT3Hg3rOxGHmORvHHmEqwZ6CHteXTa68zWUwlMgKD2kGKecEMwCyRTQQrHgSmX6G" alt="توريد قطع غيار المصاعد" class="w-full h-56 object-cover">
+            <div class="p-lg flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface-strong" data-design-text-token="headline-sm">توريد قطع الغيار</h2>
+              <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                توفير قطع الغيار المعتمدة والمطابقة للمواصفات لمختلف العلامات والأنظمة لضمان استدامة التشغيل.
+              </p>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg pt-sm border-t border-outline-variant">
+            <a href="contact.html" class="inline-flex items-center gap-xs font-label text-label-md text-secondary hover:text-primary">
+              <span>اعرف المزيد واطلب قطعة</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- 6. Technical Inspection -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline-variant rounded-md overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-card-hover flex flex-col justify-between h-full">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVX5EOb-gNyOy5GaFaYt-VdX4lez30jov3HtHiyqKimcZutzWNa6l5BvniVARs7rSbbqAxaIYE9Vpj3t6g0rXT_yTPN32IIJaU1JkMhz0tdbLGA_SllQThAfpOjM1HDnxXpxZbFpxyiS1C-7CLHFKE1kFZA8OdHfl--v2vO_4OmS5sIudctaqQCE89Ix1_H-VOIstQ7KVHdyG--EJCDM_PIFiGRXAorXNMjEyI9G36rBjbjSrhyIQq" alt="الفحص الفني للمصاعد" class="w-full h-56 object-cover">
+            <div class="p-lg flex flex-col gap-sm">
+              <h2 class="font-headline text-headline-sm text-on-surface-strong" data-design-text-token="headline-sm">الفحص الفني</h2>
+              <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+                تقييم فني شامل لحالة المصعد الحالية وإعداد تقارير هندسية توضح مستوى الأمان والاحتياجات التشغيلية.
+              </p>
+            </div>
+          </div>
+          <footer class="px-lg pb-lg pt-sm border-t border-outline-variant">
+            <a href="contact.html" class="inline-flex items-center gap-xs font-label text-label-md text-secondary hover:text-primary">
+              <span>اعرف المزيد واطلب فحصاً</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary pt-3xl pb-xl border-t-4 border-accent">
+    <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-xl pb-2xl border-b border-on-primary/15">
+      <div class="flex flex-col gap-md">
+        <div class="flex items-center gap-sm">
+          <div class="w-10 h-10 rounded bg-surface/10 flex items-center justify-center">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="4" y="3" width="16" height="18" rx="2" stroke="#C8A45D" stroke-width="1.8"></rect>
+              <path d="M12 7L9 10H15L12 7Z" fill="#FFFFFF"></path>
+              <path d="M12 17L15 14H9L12 17Z" fill="#C8A45D"></path>
+            </svg>
+          </div>
+          <span class="font-headline text-title-md text-on-primary">شركة المتحدة للمصاعد</span>
+        </div>
+        <p class="font-body text-body-sm text-on-primary/80">
+          شركة متخصصة في توريد وتركيب وصيانة وتحديث المصاعد بمدينة الرياض، وفق أعلى معايير الجودة والسلامة الهندسية.
+        </p>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <h3 class="font-headline text-title-md text-accent">روابط سريعة</h3>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-primary/85">
+          <li><a href="index.html" class="hover:text-accent transition-colors">الرئيسية</a></li>
+          <li><a href="about.html" class="hover:text-accent transition-colors">من نحن</a></li>
+          <li><a href="services.html" class="hover:text-accent transition-colors">خدماتنا</a></li>
+          <li><a href="elevators.html" class="hover:text-accent transition-colors">أنواع المصاعد</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <h3 class="font-headline text-title-md text-accent">معلومات الشركة</h3>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-primary/85">
+          <li><a href="projects.html" class="hover:text-accent transition-colors">مشاريعنا</a></li>
+          <li><a href="why-us.html" class="hover:text-accent transition-colors">لماذا تختار المتحدة؟</a></li>
+          <li><a href="faq.html" class="hover:text-accent transition-colors">الأسئلة الشائعة</a></li>
+          <li><a href="contact.html" class="hover:text-accent transition-colors">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <h3 class="font-headline text-title-md text-accent">التواصل والموقع</h3>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-primary/85">
+          <li>الرياض – المملكة العربية السعودية (المقر الرئيسي)</li>
+          <li dir="ltr" class="text-right">+966 5X XXX XXXX</li>
+          <li>info@almotahida-elevators.example</li>
+          <li>الأحد – الخميس: 8:00 ص – 5:00 م</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-md lg:px-xl pt-lg flex flex-col sm:flex-row items-center justify-between gap-sm font-body text-body-sm text-on-primary/70">
+      <p>© 2026 شركة المتحدة للمصاعد (Almotahida Elevators). جميع الحقوق محفوظة.</p>
+      <p>الرياض – المملكة العربية السعودية</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+
+</body></html>
